@@ -1,6 +1,6 @@
 # Deutschunterricht Joost – Website
 
-**Stand:** 03.12.2026 (Entwurf, noch nicht live)
+**Stand:** 09.12.2026 (Entwurf, noch nicht live)
 
 **Gebaut mit:** Claude (Claude-Code-Sitzung, Dezember 2026), als inhaltliche
 Schwester-Website von lebensberatung-joost.de mit identischem Design.
@@ -33,8 +33,6 @@ kein Cookie-Hinweis nötig.
 
 ## 4. Offene Punkte (vor Livegang klären)
 
-- **Lebenslauf der Kundin** einarbeiten (angekündigt, noch nicht angekommen) –
-  Über-mich-Seite damit anreichern, ggf. weitere Themenseiten ableiten.
 - **Domain** festlegen und registrieren (Arbeitsannahme im Code:
   deutschunterricht-joost.de – alle Canonical-/Sitemap-Angaben dann ggf. anpassen).
 - **Honorar**: aktuell bewusst ohne Preis („besprechen wir im Kennenlerngespräch“);
@@ -47,4 +45,5 @@ kein Cookie-Hinweis nötig.
 
 | Datum | Änderung |
 |---|---|
+| 09.12.2026 | Lebenslauf eingearbeitet: BAMF-Zulassung prominent (Startbereich, Fakten-Leiste, Strukturdaten), Stationen VHS Trier/Bürgerservice/CEB Akademie (2015–2026), 47 Jahre Schuldienst (1965–2012), PH Trier. Angebots-Karten neu: Alltag &amp; Beruf (A1–B2), Prüfungen &amp; Einbürgerungstest, Alphabetisierung. Online-Einzelunterricht als bevorzugte Form, Termine vorzugsweise nachmittags, drei neue FAQ. |
 | 03.12.2026 | Erstfassung: Startseite + 4 Unterseiten + Rechtsseiten, Design und Bilder von lebensberatung-joost.de übernommen, SEO/GEO-Grundausstattung (Meta, Strukturdaten, FAQ, Fakten-Leiste, Sitemap). |
